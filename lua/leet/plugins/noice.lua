@@ -63,7 +63,7 @@ return {
 						["cmp.entry.get_documentation"] = true, -- requires hrsh7th/nvim-cmp
 					},
 					signature = {
-						auto_open = { enabled = false }, -- disable auto signature help on insert mode
+						auto_open = { enabled = true }, -- disable auto signature help on insert mode
 					},
 					hover = {
 						enabled = false,
@@ -92,11 +92,11 @@ return {
 					checker = true,
 				},
 				popupmenu = {
-					enabled = false,
+					enabled = true,
 					backend = "nui",
 				},
 				signature = {
-					enabled = true,
+					enabled = false,
 				},
 			})
 		end,
