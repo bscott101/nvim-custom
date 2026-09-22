@@ -41,17 +41,16 @@ return {
 				"isort",
 				"pylint",
 				"clangd",
-				"denols",
+				"deno",
+				"gopls",
+				"pylint",
+				"black",
+				"json-lsp",
+				"lua-language-server",
+				"rust-analyzer",
+				"basedpyright",
+				"docker-language-server",
 			},
 		})
-
-		-- mason_lspconfig.setup_handlers({
-		--    --default handler
-		--    function(server_name)
-		--        lspconfig[server_name].setup({
-		--            capabilities = capabilities,
-		--        })
-		--    end,
-		--})
 	end,
 }
