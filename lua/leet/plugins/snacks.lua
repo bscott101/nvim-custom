@@ -13,6 +13,9 @@ return {
 				enabled = true,
 				exclude = { "latex" },
 			},
+			indent = {
+				enabled = true,
+			},
 			-- HACK: read picker docs @ https://github.com/folke/snacks.nvim/blob/main/docs/picker.md
 			picker = {
 				enabled = true,
